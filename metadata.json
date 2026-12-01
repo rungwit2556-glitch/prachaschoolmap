@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนเทศบาลท่าเรือประชานุกูล",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly โรงเรียนเทศบาลท่าเรือประชานุกูล พร้อมระบบกลางวัน-กลางคืนและป้ายชื่ออาคารภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
